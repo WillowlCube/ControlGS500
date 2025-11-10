@@ -1,0 +1,138 @@
+/* Basic dark mode theme for the GS500 maintenance app */
+:root {
+    --bg: #0f172a;
+    --fg: #f1f5f9;
+    --primary: #0ea5e9;
+    --secondary: #22d3ee;
+    --danger: #ef4444;
+    --warning: #facc15;
+    --ok: #10b981;
+    --border: #334155;
+    --card: #1e293b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--fg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 1rem;
+    background-color: var(--card);
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+main {
+    flex: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+footer {
+    padding: 0.5rem;
+    text-align: center;
+    font-size: 0.8rem;
+    background-color: var(--card);
+    border-top: 1px solid var(--border);
+}
+
+.card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.kpi-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.kpi {
+    flex: 1;
+    min-width: 120px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.kpi .value {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.status-OK { color: var(--ok); }
+.status-Próximo { color: var(--warning); }
+.status-Vencido { color: var(--danger); }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--bg);
+}
+
+.chart-container {
+    width: 100%;
+    height: 300px;
+    position: relative;
+}
+
+canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+form input, form select {
+    padding: 0.5rem;
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--fg);
+    border-radius: 0.25rem;
+}
+
+form button {
+    padding: 0.5rem 1rem;
+    background-color: var(--primary);
+    border: none;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    color: var(--bg);
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: var(--secondary);
+}
